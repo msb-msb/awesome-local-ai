@@ -303,7 +303,7 @@ Running autonomous AI agents locally.
 
 ### Frameworks
 
-- [OpenClaw](https://github.com/open-claw/open-claw) - Open-source AI agent framework
+- [OpenClaw](https://github.com/openclaw/openclaw) - Open-source AI agent framework
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Autonomous GPT-4 agent
 - [CrewAI](https://github.com/joaomdmoura/crewAI) - Multi-agent orchestration
 - [LangChain](https://github.com/langchain-ai/langchain) - LLM application framework
@@ -514,7 +514,6 @@ Where to get help and stay updated.
 
 ### Other
 
-- [HuggingFace Discussions](https://huggingface.co/discussions) - Model-specific discussions
 - [llama.cpp GitHub Discussions](https://github.com/ggerganov/llama.cpp/discussions) - Technical questions
 - [LocalAI Slack](https://localai.io/) - LocalAI community
 
