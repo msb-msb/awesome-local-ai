@@ -121,6 +121,7 @@ The software that actually runs the models.
 
 - [llama.cpp](https://github.com/ggerganov/llama.cpp) - The foundational CPU/GPU inference engine, supports GGUF
 - [Ollama](https://github.com/ollama/ollama) - User-friendly wrapper around llama.cpp with model management
+- [Onyx Infer](https://github.com/phantom5125/onyx-infer) - Generate 4096×4096 MiniMax-H3-Image outputs locally on Apple silicon with C++20 and Metal 4.
 - [vLLM](https://github.com/vllm-project/vllm) - High-throughput serving for production deployments
 - [ExLlamaV2](https://github.com/turboderp/exllamav2) - Fastest single-user NVIDIA inference, EXL2 format
 - [Kapitsa](https://github.com/nace-ai/kapitsa) - Runs LLMs natively on Apple silicon (Metal, Neural Engine) behind OpenAI/Anthropic-compatible APIs
