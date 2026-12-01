@@ -42,6 +42,7 @@ New to local AI? Start here.
 
 Interactive tools for planning and optimizing your local AI setup.
 
+- [LLM Memory Requirements](https://github.com/DanielChernov7/llm-memory-requirements) - Check a model fits before downloading: VRAM/RAM by quant and context, offline script
 - [Local AI Planning Tool](https://insiderllm.com/tools/vram-calculator/) - Interactive VRAM calculator with hardware, model, and task entry points
 
 ## Hardware Guides
