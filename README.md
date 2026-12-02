@@ -303,6 +303,7 @@ Running autonomous AI agents locally.
 
 ### Frameworks
 
+- [OpenBridge](https://github.com/toskaman/openbridge) - Run local AI to add verified device controls with undo on TV, watch, and IoT
 - [OpenClaw](https://github.com/open-claw/open-claw) - Open-source AI agent framework
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Autonomous GPT-4 agent
 - [CrewAI](https://github.com/joaomdmoura/crewAI) - Multi-agent orchestration
