@@ -125,6 +125,7 @@ The software that actually runs the models.
 - [ExLlamaV2](https://github.com/turboderp/exllamav2) - Fastest single-user NVIDIA inference, EXL2 format
 - [Kapitsa](https://github.com/nace-ai/kapitsa) - Runs LLMs natively on Apple silicon (Metal, Neural Engine) behind OpenAI/Anthropic-compatible APIs
 - [MLX](https://github.com/ml-explore/mlx) - Apple's framework optimized for M-series Macs
+- [Higgs](https://github.com/panbanda/higgs) - Serve MLX models on a Mac with OpenAI and Anthropic APIs, provider routing, and a dashboard
 - [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) - Python bindings for llama.cpp
 - [candle](https://github.com/huggingface/candle) - Rust ML framework with LLM support
 
