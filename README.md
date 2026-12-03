@@ -104,6 +104,7 @@ Figuring out what hardware you need (or what to do with what you have).
 - [Mac Studio M4 Every Config](https://insiderllm.com/guides/mac-studio-m4-local-ai/) - M4 Max 128GB vs M3 Ultra 512GB ranked
 - [8GB Apple Silicon Local AI](https://insiderllm.com/guides/8gb-apple-silicon-local-ai/) - What actually runs on a budget Mac
 - [Best Local LLMs for Mac 2026](https://insiderllm.com/guides/best-local-llms-mac-2026/) - Top picks for M-series
+- [Best Local LLM for Mac by Memory](https://aiagents.org.uk/best-local-llm-mac/) - Which free model fits 8 to 128 GB of Mac memory, with Ollama commands and licences
 - [AMD vs NVIDIA for Local AI](https://insiderllm.com/guides/amd-vs-nvidia-local-ai-rocm/) - ROCm reality check
 - [ROCm vs CUDA in 2026](https://insiderllm.com/guides/rocm-vs-cuda-local-ai-2026/) - The software gap nobody talks about
 - [rocm-rdna4-windows](https://github.com/cantascendia/rocm-rdna4-windows) - Native PyTorch on AMD RX 9070 XT (RDNA4) on Windows, no WSL2; pinned ROCm 7.2.1 wheels
