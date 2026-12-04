@@ -474,6 +474,7 @@ Practical applications and scenario-specific guides.
 - [Local AI for Small Business](https://insiderllm.com/guides/local-ai-small-business-replace-subscriptions/) - Replace $1,500/yr in AI subscriptions with a $600 mini PC
 - [Rescued Hardware, Rescued Bees](https://insiderllm.com/guides/rescued-hardware-rescued-bees/) - Building tech from what others throw away
 - [DailyVox](https://getdailyvox.com) - iOS voice diary with on-device sentiment, entity, and personality analysis; no cloud, no data collection
+- [Infinity Vaults](https://www.infinityvaults.com/features/ai/) - iPhone vault with free on-device chat and image generation via MLX; no account
 
 ### Philosophy & Opinion
 
