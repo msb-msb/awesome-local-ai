@@ -395,6 +395,7 @@ Going deeper into local AI.
 - [Coqui TTS](https://github.com/coqui-ai/TTS) - Text-to-speech synthesis
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly ONNX text-to-speech
 - [Piper](https://github.com/rhasspy/piper) - Fast local TTS
+- [Yap](https://yapapp.cc) - Offline on-device voice dictation for macOS, Windows, iOS, and Android using local Parakeet v3 and Whisper models, with an [open 25-language Apple Silicon ASR benchmark](https://yapapp.cc/data/on-device-asr-benchmark)
 
 ### Distributed Inference
 
