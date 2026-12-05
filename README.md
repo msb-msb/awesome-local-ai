@@ -43,6 +43,7 @@ New to local AI? Start here.
 Interactive tools for planning and optimizing your local AI setup.
 
 - [Local AI Planning Tool](https://insiderllm.com/tools/vram-calculator/) - Interactive VRAM calculator with hardware, model, and task entry points
+- [quantized.uk](https://quantized.uk/) - See which quantized LLMs fit your GPU or Mac, with a free no-signup VRAM calculator
 
 ## Hardware Guides
 
