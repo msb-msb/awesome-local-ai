@@ -383,6 +383,7 @@ Going deeper into local AI.
 - [LoRA Training on Consumer Hardware](https://insiderllm.com/guides/lora-training-consumer-hardware/) - Fine-tune locally on your GPU
 - [NanoLlama Train From Scratch](https://insiderllm.com/guides/nanollama-train-llama-from-scratch/) - Train your own Llama from zero
 - [Axolotl](https://github.com/OpenAccess-AI-Collective/axolotl) - Streamlined fine-tuning tool
+- [DistillStudio](https://github.com/cherubuffs-ops/DistillStudio) - Lets non-coders teach a small local model overnight on an NVIDIA gaming GPU.
 - [Unsloth](https://github.com/unslothai/unsloth) - 2x faster fine-tuning
 - [PEFT](https://github.com/huggingface/peft) - HuggingFace parameter-efficient fine-tuning
 - [ML Library Corpus](https://github.com/ATOM00blue/machine-learning-library) - Curated ML education corpus (papers, lectures, explainers) in clean Markdown, for RAG or fine-tuning a domain model
