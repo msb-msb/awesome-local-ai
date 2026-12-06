@@ -375,6 +375,7 @@ Going deeper into local AI.
 - [Qdrant](https://github.com/qdrant/qdrant) - Vector similarity search engine
 - [FAISS](https://github.com/facebookresearch/faiss) - Facebook's similarity search library
 - [ternlight](https://github.com/soycaporal/ternlight) - On-device sentence embeddings for semantic search/RAG; ternary 1.58-bit, ~5-7 MB, runs in-browser via WASM
+- [EmbeddingGemma 2 Core ML](https://github.com/Delavalom/embeddinggemma-coreml) - On-device text and image search on iPhone and Mac, using Google's EmbeddingGemma 2
 
 ### Fine-Tuning & Training
 
