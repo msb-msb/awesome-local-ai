@@ -296,6 +296,7 @@ Interfaces and tools for running image generation locally.
 - [IP-Adapter](https://github.com/tencent-ailab/IP-Adapter) - Style and subject transfer
 - [AnimateDiff](https://github.com/guoyww/AnimateDiff) - Video generation from SD
 - [Upscayl](https://github.com/upscayl/upscayl) - AI image upscaling
+- [z-image-consumer](https://github.com/4lbi3/z-image-consumer) - Run Z-Image-Turbo on low-VRAM NVIDIA GPUs with BF16 Exact mode and configurable budgets.
 
 ## AI Agents
 
