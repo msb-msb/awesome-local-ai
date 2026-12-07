@@ -395,6 +395,7 @@ Going deeper into local AI.
 - [Coqui TTS](https://github.com/coqui-ai/TTS) - Text-to-speech synthesis
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly ONNX text-to-speech
 - [Piper](https://github.com/rhasspy/piper) - Fast local TTS
+- [podcast-to-notion-skill](https://github.com/JinghaoZhao/podcast-to-notion-skill) - Local-first Apple Silicon podcast diarization & transcription (Senko CoreML + MLX Qwen3-ASR, zero API keys) with Notion MCP sync
 
 ### Distributed Inference
 
