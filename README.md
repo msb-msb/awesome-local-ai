@@ -208,6 +208,7 @@ GUIs and web interfaces for interacting with local models.
 - [DeepSeek](https://github.com/deepseek-ai) - Strong reasoning and coding models
 - [Phi](https://huggingface.co/microsoft/phi-4) - Microsoft's small-but-capable models
 - [Gemma](https://ai.google.dev/gemma) - Google's open models
+- [JevAlt](https://github.com/mertkayacs/jevalt) - 4B decision models (EN, TR, DE) giving calibrated option odds in 3 GB RAM
 
 #### Model Guides
 
@@ -313,6 +314,7 @@ Running autonomous AI agents locally.
 - [SmarterRouter](https://insiderllm.com/guides/smarterrouter-vram-aware-llm-gateway-local-ai/) - VRAM-aware LLM gateway for local AI
 - [Hivekeep](https://github.com/MarlBurroW/hivekeep) - Self-hosted team of specialized AI agents with persistent memory and a web UI; works with local models via Ollama
 - [CorvinOS](https://github.com/CorvinLabs/CorvinOS) - Self-hosted agentic OS connecting local Ollama models to Discord, Telegram, WhatsApp, Slack, and Email
+- [Tholos](https://github.com/mertkayacs/tholos) - Scheduled assistant teams on local models, with approval rules for each action
 
 ### OpenClaw Guides
 
