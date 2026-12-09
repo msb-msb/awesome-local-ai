@@ -395,6 +395,7 @@ Going deeper into local AI.
 - [Coqui TTS](https://github.com/coqui-ai/TTS) - Text-to-speech synthesis
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly ONNX text-to-speech
 - [Piper](https://github.com/rhasspy/piper) - Fast local TTS
+- [podcast-agent-skill](https://github.com/JinghaoZhao/podcast-agent-skill) - Universal local-first podcast transcription & AI agent skill (15+ platforms, MLX/CoreML + faster-whisper, Ollama/14 providers, 9-language bilingual notes, Obsidian/Notion/Readwise/Logseq/Anki export)
 
 ### Distributed Inference
 
