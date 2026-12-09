@@ -43,6 +43,7 @@ New to local AI? Start here.
 Interactive tools for planning and optimizing your local AI setup.
 
 - [Local AI Planning Tool](https://insiderllm.com/tools/vram-calculator/) - Interactive VRAM calculator with hardware, model, and task entry points
+- [TensorLight](https://tensorlight.dev/models) - Free VRAM and speed calculator for 41 open-weights models on 38 GPUs, Macs and mini PCs, with a page per model and per desk-side machine
 
 ## Hardware Guides
 
