@@ -42,6 +42,7 @@ New to local AI? Start here.
 
 Interactive tools for planning and optimizing your local AI setup.
 
+- [LLMHardware.io VRAM Calculator](https://llmhardware.io/vram-calculator) - Shows if a model and context fit your GPU, Mac or mini PC before you download
 - [Local AI Planning Tool](https://insiderllm.com/tools/vram-calculator/) - Interactive VRAM calculator with hardware, model, and task entry points
 
 ## Hardware Guides
