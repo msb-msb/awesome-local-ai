@@ -43,6 +43,7 @@ New to local AI? Start here.
 Interactive tools for planning and optimizing your local AI setup.
 
 - [Local AI Planning Tool](https://insiderllm.com/tools/vram-calculator/) - Interactive VRAM calculator with hardware, model, and task entry points
+- [LLM Run Commands](https://txoserver.com/tools/llm-commands) - Ollama tags, Hugging Face IDs and vLLM commands for popular open models, ready to copy
 
 ## Hardware Guides
 
@@ -51,6 +52,7 @@ Figuring out what hardware you need (or what to do with what you have).
 ### VRAM Requirements
 
 - [How Much VRAM Do You Need?](https://insiderllm.com/guides/vram-requirements-local-llms/) - Model size to VRAM mapping
+- [LLM VRAM Requirements by Model](https://txoserver.com/models) - VRAM needed by 22 open models (Llama, Qwen, DeepSeek, Mistral, Gemma, Flux, Whisper) at 4-, 8- and 16-bit, with the GPUs that fit
 - [What Can You Run on 4GB VRAM](https://insiderllm.com/guides/what-can-you-run-4gb-vram/) - GTX 1650, 1050 Ti users
 - [What Can You Run on 8GB VRAM](https://insiderllm.com/guides/what-can-you-run-8gb-vram/) - RTX 3060 Ti, 4060 class
 - [The 8GB VRAM Trap](https://insiderllm.com/guides/8gb-vram-trap-local-ai/) - What "runs on 8GB" actually means after quantization
