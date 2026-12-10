@@ -415,6 +415,7 @@ Going deeper into local AI.
 - [Local Alternatives to Claude Code](https://insiderllm.com/guides/local-alternatives-claude-code-2026/) - Code agents without cloud
 - [5 Levels of AI Coding](https://insiderllm.com/guides/five-levels-of-ai-coding-dark-factories/) - From autocomplete to dark factories
 - [CodeLlama vs DeepSeek vs Qwen Coder](https://insiderllm.com/guides/codellama-vs-deepseek-coder-vs-qwen-coder/) - Coding model comparison
+- [Reflexor](https://reflexor.com.br) - Free, offline-first AI coding assistant and agent for VS Code and Cursor
 
 ### Cost & Strategy
 
