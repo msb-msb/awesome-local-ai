@@ -165,6 +165,7 @@ GUIs and web interfaces for interacting with local models.
 - [Off Grid AI Desktop](https://getoffgridai.co/desktop) - Open-source macOS app for fully-offline local AI: LLM chat, image generation, dictation, and personal memory/RAG
 - [Typer](https://typer.space) - Free on-device AI chat for macOS (Apple Silicon); no account, no cloud, works offline
 - [Skales](https://skales.app/) - Local-first desktop AI agent; runs goals autonomously, Ollama or 15+ providers
+- [Wombow](https://wombow.com/download) - Windows 10/11 AI gaming companion with an optional local mode (~10 GB VRAM free / 12 GB+ GPU, no time limit, screen frames stay on your PC), floating mascot overlay, and BYOK voice
 - [lilbee](https://github.com/tobocop2/lilbee) - Single-executable local-model manager; answers questions about your files and code with citations, terminal UI + MCP server
 - [OATS](https://github.com/ariso-ai/oats) - On-device macOS meeting notes with transcription, speaker labels, and AI summaries
 
