@@ -394,6 +394,7 @@ Going deeper into local AI.
 - [whisper.cpp](https://github.com/ggerganov/whisper.cpp) - Fast Whisper inference
 - [Coqui TTS](https://github.com/coqui-ai/TTS) - Text-to-speech synthesis
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly ONNX text-to-speech
+- [Mirli](https://github.com/mirli-ai/soundbox) - Make sound effects, music, speech and cloned voices offline, with an MCP server for agents
 - [Piper](https://github.com/rhasspy/piper) - Fast local TTS
 
 ### Distributed Inference
