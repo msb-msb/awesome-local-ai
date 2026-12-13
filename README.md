@@ -127,6 +127,7 @@ The software that actually runs the models.
 - [MLX](https://github.com/ml-explore/mlx) - Apple's framework optimized for M-series Macs
 - [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) - Python bindings for llama.cpp
 - [candle](https://github.com/huggingface/candle) - Rust ML framework with LLM support
+- [DecisionGator](https://github.com/CarlFreeAiEngineer/DecisionGator) - Yes/no and pick-one decisions about text as a library call; offline CPU, 7 languages
 
 ### Guides
 
