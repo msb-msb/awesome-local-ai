@@ -314,6 +314,8 @@ Running autonomous AI agents locally.
 - [Hivekeep](https://github.com/MarlBurroW/hivekeep) - Self-hosted team of specialized AI agents with persistent memory and a web UI; works with local models via Ollama
 - [CorvinOS](https://github.com/CorvinLabs/CorvinOS) - Self-hosted agentic OS connecting local Ollama models to Discord, Telegram, WhatsApp, Slack, and Email
 
+- [OAra Prometheus](https://github.com/OAraLabs/Prometheus) - MIT-licensed local-first AI agent daemon (Python) and native desktop cockpit ([OAra Beacon](https://github.com/OAraLabs/Beacon)) for Ollama, llama.cpp, and vLLM; includes tool-call repair, SQLite lossless memory + Obsidian-compatible wiki, offline HTML artifacts, OAuth 2.1 MCP connectors, and OS-enforced approval gates
+
 ### OpenClaw Guides
 
 - [OpenClaw Setup Guide](https://insiderllm.com/guides/openclaw-setup-guide/) - Local AI agent installation
