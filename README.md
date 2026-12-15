@@ -167,6 +167,7 @@ GUIs and web interfaces for interacting with local models.
 - [Skales](https://skales.app/) - Local-first desktop AI agent; runs goals autonomously, Ollama or 15+ providers
 - [lilbee](https://github.com/tobocop2/lilbee) - Single-executable local-model manager; answers questions about your files and code with citations, terminal UI + MCP server
 - [OATS](https://github.com/ariso-ai/oats) - On-device macOS meeting notes with transcription, speaker labels, and AI summaries
+- [NidoOffice](https://office.nido-holdings.com) - Local-first cross-platform desktop office suite (DOCX, XLSX with Rust engine, PPTX, PDF with offline OCR) that connects directly to Ollama / LM Studio and exposes a 33-tool local MCP server
 
 ### Web Interfaces
 
