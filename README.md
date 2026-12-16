@@ -108,6 +108,7 @@ Figuring out what hardware you need (or what to do with what you have).
 - [ROCm vs CUDA in 2026](https://insiderllm.com/guides/rocm-vs-cuda-local-ai-2026/) - The software gap nobody talks about
 - [rocm-rdna4-windows](https://github.com/cantascendia/rocm-rdna4-windows) - Native PyTorch on AMD RX 9070 XT (RDNA4) on Windows, no WSL2; pinned ROCm 7.2.1 wheels
 - [Laptop vs Desktop for Local AI](https://insiderllm.com/guides/laptop-vs-desktop-local-ai/) - Portability tradeoffs
+- [Comparing two GPU layouts on Windows 11](https://jehorizon.com/blog/multi-gpu-local-gguf-layer-splitting-windows-11-pcie/) - Record per-card VRAM, first-token latency and decode speed for the same GGUF model.
 - [CPU-Only LLMs](https://insiderllm.com/guides/cpu-only-llms-what-actually-works/) - Running models without a GPU
 - [WSL2 for Local AI](https://insiderllm.com/guides/wsl2-local-ai-windows-guide/) - Complete Windows setup with GPU passthrough
 - [WSL2 + Ollama Setup](https://insiderllm.com/guides/wsl2-ollama-windows-setup-guide/) - GPU passthrough, Docker Compose, VPN fixes
