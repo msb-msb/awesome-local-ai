@@ -158,6 +158,7 @@ GUIs and web interfaces for interacting with local models.
 
 ### Desktop Applications
 
+- [Deixa](https://github.com/paulopierrondi/deixa) - Local-first MIT macOS meeting copilot with Whisper, Gemma 4, offline OCR, and pure-SVG visuals
 - [LM Studio](https://lmstudio.ai/) - Polished desktop app with built-in model browser
 - [GPT4All](https://gpt4all.io/) - Simple desktop app, good for beginners
 - [Jan](https://jan.ai/) - Open-source ChatGPT alternative with local models
