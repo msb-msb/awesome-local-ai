@@ -398,6 +398,7 @@ Going deeper into local AI.
 
 ### Distributed Inference
 
+- [Mac Mini Cluster for Local LLMs](https://devpulse.sh/local-ai/mac-mini-cluster) - Fit and cost matrices for 1–4 minis, plus MLX distributed and RDMA over Thunderbolt 5 setup
 - [mycoSwarm vs Exo vs Petals](https://insiderllm.com/guides/mycoswarm-vs-exo-petals-nanobot/) - Distributed inference frameworks compared
 - [mycoSwarm WiFi Laptop Setup](https://insiderllm.com/guides/mycoswarm-wifi-laptop-borrowed-gpu/) - Distributed AI on borrowed GPUs
 - [Why mycoSwarm Was Born](https://insiderllm.com/guides/why-mycoswarm-was-born/) - From Claude Code envy to building a distributed AI runtime
