@@ -158,6 +158,7 @@ GUIs and web interfaces for interacting with local models.
 
 ### Desktop Applications
 
+- [Alopo](https://tryalopo.com/) - Practise spoken English with a local AI conversation partner on Apple silicon Macs.
 - [LM Studio](https://lmstudio.ai/) - Polished desktop app with built-in model browser
 - [GPT4All](https://gpt4all.io/) - Simple desktop app, good for beginners
 - [Jan](https://jan.ai/) - Open-source ChatGPT alternative with local models
