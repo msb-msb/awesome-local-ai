@@ -162,6 +162,7 @@ GUIs and web interfaces for interacting with local models.
 - [GPT4All](https://gpt4all.io/) - Simple desktop app, good for beginners
 - [Jan](https://jan.ai/) - Open-source ChatGPT alternative with local models
 - [Msty](https://msty.app/) - Mac-native LLM interface
+- [ModelBar](https://github.com/matteocrippa/modelbar) - Run local MLX models from the menu bar with OpenAI and Anthropic APIs
 - [Off Grid AI Desktop](https://getoffgridai.co/desktop) - Open-source macOS app for fully-offline local AI: LLM chat, image generation, dictation, and personal memory/RAG
 - [Typer](https://typer.space) - Free on-device AI chat for macOS (Apple Silicon); no account, no cloud, works offline
 - [Skales](https://skales.app/) - Local-first desktop AI agent; runs goals autonomously, Ollama or 15+ providers
