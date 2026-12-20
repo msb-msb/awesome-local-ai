@@ -42,6 +42,7 @@ New to local AI? Start here.
 
 Interactive tools for planning and optimizing your local AI setup.
 
+- [DASTA VRAM Calculator](https://www.dasta-gmbh.de/en/insights/vram-calculator/) - Plan VRAM for parallel requests: weights, full-context KV cache, Ollama/vLLM/Mac
 - [Local AI Planning Tool](https://insiderllm.com/tools/vram-calculator/) - Interactive VRAM calculator with hardware, model, and task entry points
 
 ## Hardware Guides
