@@ -313,6 +313,7 @@ Running autonomous AI agents locally.
 - [SmarterRouter](https://insiderllm.com/guides/smarterrouter-vram-aware-llm-gateway-local-ai/) - VRAM-aware LLM gateway for local AI
 - [Hivekeep](https://github.com/MarlBurroW/hivekeep) - Self-hosted team of specialized AI agents with persistent memory and a web UI; works with local models via Ollama
 - [CorvinOS](https://github.com/CorvinLabs/CorvinOS) - Self-hosted agentic OS connecting local Ollama models to Discord, Telegram, WhatsApp, Slack, and Email
+- [Dost Agent](https://github.com/Kunal650/dost-agent) - Free Hinglish personal AI agent with 500 auto-matched skills; runs locally via Ollama, stdlib-only Python, memory/voice/web search/notes, no API bill
 
 ### OpenClaw Guides
 
