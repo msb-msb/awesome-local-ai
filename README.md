@@ -119,6 +119,7 @@ Figuring out what hardware you need (or what to do with what you have).
 
 The software that actually runs the models.
 
+- [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) - Replays accepted DFlash2 prefixes in SGLang on local NVIDIA GPUs
 - [llama.cpp](https://github.com/ggerganov/llama.cpp) - The foundational CPU/GPU inference engine, supports GGUF
 - [Ollama](https://github.com/ollama/ollama) - User-friendly wrapper around llama.cpp with model management
 - [vLLM](https://github.com/vllm-project/vllm) - High-throughput serving for production deployments
