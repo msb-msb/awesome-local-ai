@@ -395,6 +395,7 @@ Going deeper into local AI.
 - [Coqui TTS](https://github.com/coqui-ai/TTS) - Text-to-speech synthesis
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly ONNX text-to-speech
 - [Piper](https://github.com/rhasspy/piper) - Fast local TTS
+- [WaveOrbit](https://waveorbit.runlocaltools.com/) - On-device Whisper transcription for audio and video in the browser; no upload, free tier
 
 ### Distributed Inference
 
