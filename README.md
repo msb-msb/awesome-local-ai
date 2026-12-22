@@ -167,6 +167,7 @@ GUIs and web interfaces for interacting with local models.
 - [Skales](https://skales.app/) - Local-first desktop AI agent; runs goals autonomously, Ollama or 15+ providers
 - [lilbee](https://github.com/tobocop2/lilbee) - Single-executable local-model manager; answers questions about your files and code with citations, terminal UI + MCP server
 - [OATS](https://github.com/ariso-ai/oats) - On-device macOS meeting notes with transcription, speaker labels, and AI summaries
+- [Afterword](https://getafterword.me) - Native macOS menu-bar meeting notes with on-device transcription, Apple Intelligence or Ollama summaries, and plain Markdown files; no bot, no cloud
 
 ### Web Interfaces
 
