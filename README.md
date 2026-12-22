@@ -445,6 +445,7 @@ Going deeper into local AI.
 ### Troubleshooting
 
 - [Local AI Troubleshooting Guide](https://insiderllm.com/guides/local-ai-troubleshooting-guide/) - Fix common problems
+- [Mac Sleep or Ollama Model Reload?](https://www.macbaram.com/guides/keep-ollama-running-while-display-sleeps/#idle-check) - Check whether reloading a local model explains a slow first reply after a break
 - [Ollama Troubleshooting Guide](https://insiderllm.com/guides/ollama-troubleshooting-guide/) - Ollama-specific fixes
 - [Ollama Mac Troubleshooting](https://insiderllm.com/guides/ollama-mac-troubleshooting/) - Metal, memory pressure, slow performance
 - [CUDA Out of Memory Fix](https://insiderllm.com/guides/cuda-out-of-memory-fix/) - GPU memory errors solved
