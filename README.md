@@ -394,6 +394,7 @@ Going deeper into local AI.
 - [whisper.cpp](https://github.com/ggerganov/whisper.cpp) - Fast Whisper inference
 - [Coqui TTS](https://github.com/coqui-ai/TTS) - Text-to-speech synthesis
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly ONNX text-to-speech
+- [Mouthtype](https://github.com/CodesWhat/mouthtype) - Dictate into Mac apps with on-device speech and cleanup, no account (macOS 26+, Apple silicon)
 - [Piper](https://github.com/rhasspy/piper) - Fast local TTS
 
 ### Distributed Inference
