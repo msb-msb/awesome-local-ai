@@ -313,6 +313,7 @@ Running autonomous AI agents locally.
 - [SmarterRouter](https://insiderllm.com/guides/smarterrouter-vram-aware-llm-gateway-local-ai/) - VRAM-aware LLM gateway for local AI
 - [Hivekeep](https://github.com/MarlBurroW/hivekeep) - Self-hosted team of specialized AI agents with persistent memory and a web UI; works with local models via Ollama
 - [CorvinOS](https://github.com/CorvinLabs/CorvinOS) - Self-hosted agentic OS connecting local Ollama models to Discord, Telegram, WhatsApp, Slack, and Email
+- [NyxSynth MCP](https://github.com/NyxSynth/nyxsynth-mcp) - Enforces crash-safe local SQLite WAL spend limits and HTTP 402 guards for AI agents (v0.3.0)
 
 ### OpenClaw Guides
 
