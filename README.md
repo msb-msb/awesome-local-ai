@@ -67,6 +67,7 @@ Figuring out what hardware you need (or what to do with what you have).
 ### Buying Guides
 
 - [GPU Buying Guide for Local AI](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) - Price/performance analysis
+- [Used GPU Prices by $/GB](https://canirunlocal.xyz/cheapest-gpu-for-local-ai/) - Dated eBay sold medians for 11 used GPUs ranked by dollars per GB of VRAM, with sale counts and the model class each card unlocks. Updated weekly.
 - [Best GPU Under $300](https://insiderllm.com/guides/best-gpu-under-300-local-ai/) - RTX 3060 12GB, RX 7600, Arc B580 compared
 - [Best GPU Under $500](https://insiderllm.com/guides/best-gpu-under-500-local-ai/) - RTX 4060 Ti 16GB, used RTX 3080, RX 7700 XT
 - [Used RTX 3090 Buying Guide](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) - The value king for 24GB VRAM
