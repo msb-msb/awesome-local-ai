@@ -313,6 +313,7 @@ Running autonomous AI agents locally.
 - [SmarterRouter](https://insiderllm.com/guides/smarterrouter-vram-aware-llm-gateway-local-ai/) - VRAM-aware LLM gateway for local AI
 - [Hivekeep](https://github.com/MarlBurroW/hivekeep) - Self-hosted team of specialized AI agents with persistent memory and a web UI; works with local models via Ollama
 - [CorvinOS](https://github.com/CorvinLabs/CorvinOS) - Self-hosted agentic OS connecting local Ollama models to Discord, Telegram, WhatsApp, Slack, and Email
+- [Alook](https://alook.ai/multiplayer-ai) - Open-source (Apache-2.0) multiplayer team workspace connecting local Claude Code, Codex, and OpenCode agents running on each developer's machine into shared rooms ([GitHub](https://github.com/alookai/alook))
 
 ### OpenClaw Guides
 
