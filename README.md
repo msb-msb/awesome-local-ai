@@ -127,6 +127,7 @@ The software that actually runs the models.
 - [MLX](https://github.com/ml-explore/mlx) - Apple's framework optimized for M-series Macs
 - [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) - Python bindings for llama.cpp
 - [candle](https://github.com/huggingface/candle) - Rust ML framework with LLM support
+- [Tubali](https://github.com/mudbase/tubali) - Runs GGUF models on CPU servers inside a hard RAM limit, streaming MoE experts from SSD
 
 ### Guides
 
