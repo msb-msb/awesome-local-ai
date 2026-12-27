@@ -313,6 +313,7 @@ Running autonomous AI agents locally.
 - [SmarterRouter](https://insiderllm.com/guides/smarterrouter-vram-aware-llm-gateway-local-ai/) - VRAM-aware LLM gateway for local AI
 - [Hivekeep](https://github.com/MarlBurroW/hivekeep) - Self-hosted team of specialized AI agents with persistent memory and a web UI; works with local models via Ollama
 - [CorvinOS](https://github.com/CorvinLabs/CorvinOS) - Self-hosted agentic OS connecting local Ollama models to Discord, Telegram, WhatsApp, Slack, and Email
+- [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) - Open-source (Apache-2.0) Windows desktop AI agent and background browser harness (no focus steal) with bundled llama.cpp/GGUF, Ollama, LM Studio, Colab remote GPU, unattended Goals, and MCP bridge
 
 ### OpenClaw Guides
 
