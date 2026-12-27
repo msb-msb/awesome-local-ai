@@ -42,6 +42,7 @@ New to local AI? Start here.
 
 Interactive tools for planning and optimizing your local AI setup.
 
+- [AnonArk Llama 3.3 70B Memory Calculator](https://anonark.com/article-media/llama-70b-memory) - See how many chats would wait on the same GPU with three Ollama model files
 - [Local AI Planning Tool](https://insiderllm.com/tools/vram-calculator/) - Interactive VRAM calculator with hardware, model, and task entry points
 
 ## Hardware Guides
