@@ -171,6 +171,7 @@ GUIs and web interfaces for interacting with local models.
 ### Web Interfaces
 
 - [Open WebUI](https://github.com/open-webui/open-webui) - ChatGPT-style interface, works with Ollama
+- [Scribbler](https://github.com/gopi-suvanam/scribbler) - Runs WebLLM models inside a browser JavaScript notebook, so prompts stay on your machine.
 - [text-generation-webui](https://github.com/oobabooga/text-generation-webui) - The Swiss Army knife of local AI UIs
 - [SillyTavern](https://github.com/SillyTavern/SillyTavern) - Frontend for chat/roleplay with local models
 - [LibreChat](https://github.com/danny-avila/LibreChat) - Multi-provider chat interface
