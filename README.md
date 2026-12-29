@@ -395,6 +395,7 @@ Going deeper into local AI.
 - [Coqui TTS](https://github.com/coqui-ai/TTS) - Text-to-speech synthesis
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly ONNX text-to-speech
 - [Piper](https://github.com/rhasspy/piper) - Fast local TTS
+- [Voltip with TinyASR](https://github.com/sma-abyar/voltip) - Dictate into desktop apps offline with a CPU and a TinyASR model for your language.
 
 ### Distributed Inference
 
