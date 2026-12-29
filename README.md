@@ -395,6 +395,7 @@ Going deeper into local AI.
 - [Coqui TTS](https://github.com/coqui-ai/TTS) - Text-to-speech synthesis
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly ONNX text-to-speech
 - [Piper](https://github.com/rhasspy/piper) - Fast local TTS
+- [BooByte Vox](https://boobyte.com/vox) - Free offline Windows Whisper dictation (global hotkey, 1-click GGML models) and Android Pocket Local-AI bridge over local Wi-Fi
 
 ### Distributed Inference
 
