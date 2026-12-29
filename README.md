@@ -158,6 +158,7 @@ GUIs and web interfaces for interacting with local models.
 
 ### Desktop Applications
 
+- [Backbone](https://github.com/mandarwagh9/backbone) - Shows which text, vision and image models fit your memory, then runs them
 - [LM Studio](https://lmstudio.ai/) - Polished desktop app with built-in model browser
 - [GPT4All](https://gpt4all.io/) - Simple desktop app, good for beginners
 - [Jan](https://jan.ai/) - Open-source ChatGPT alternative with local models
