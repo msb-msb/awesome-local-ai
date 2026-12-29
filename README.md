@@ -395,6 +395,7 @@ Going deeper into local AI.
 - [Coqui TTS](https://github.com/coqui-ai/TTS) - Text-to-speech synthesis
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly ONNX text-to-speech
 - [Piper](https://github.com/rhasspy/piper) - Fast local TTS
+- [Phosphene](https://phosphene.video/) - Free, MIT open-source offline Apple MLX studio for local AI video with sound (LTX-2.5, Hailuo H3), layered image editing, 24-language TTS, and 48 kHz music on Apple Silicon Macs ([GitHub](https://github.com/mrbizarro/Phosphene), [CC-BY-4.0 Benchmarks](https://phosphene.video/benchmarks/))
 
 ### Distributed Inference
 
