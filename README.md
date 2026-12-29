@@ -43,6 +43,7 @@ New to local AI? Start here.
 Interactive tools for planning and optimizing your local AI setup.
 
 - [Local AI Planning Tool](https://insiderllm.com/tools/vram-calculator/) - Interactive VRAM calculator with hardware, model, and task entry points
+- [WattLlama](https://github.com/depthark/wattllama) - See what each local model costs in watts and Wh per 1k tokens
 
 ## Hardware Guides
 
