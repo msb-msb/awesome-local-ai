@@ -175,6 +175,7 @@ GUIs and web interfaces for interacting with local models.
 - [SillyTavern](https://github.com/SillyTavern/SillyTavern) - Frontend for chat/roleplay with local models
 - [LibreChat](https://github.com/danny-avila/LibreChat) - Multi-provider chat interface
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - RAG-focused interface with document upload
+- [Cuddybots](https://github.com/launchtavern/cuddybots) - Local chat and bot studio (formerly Local Bot Studio) for Ollama, LM Studio, llama.cpp and more, with bots and voice
 
 ### Guides
 
