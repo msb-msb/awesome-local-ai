@@ -306,6 +306,7 @@ Running autonomous AI agents locally.
 - [OpenClaw](https://github.com/open-claw/open-claw) - Open-source AI agent framework
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Autonomous GPT-4 agent
 - [CrewAI](https://github.com/joaomdmoura/crewAI) - Multi-agent orchestration
+- [Lacuna Agent](https://github.com/Odnar-Lab/lacuna-agent) - Private local agents that ask before changing files, with sandbox; no account or extra packages.
 - [LangChain](https://github.com/langchain-ai/langchain) - LLM application framework
 - [LlamaIndex](https://github.com/run-llama/llama_index) - Data framework for LLM apps
 - [Haystack](https://github.com/deepset-ai/haystack) - NLP framework for agents
