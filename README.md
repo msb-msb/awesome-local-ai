@@ -42,6 +42,7 @@ New to local AI? Start here.
 
 Interactive tools for planning and optimizing your local AI setup.
 
+- [For you](https://github.com/ferdousbhai/for-you) - Mute mail, chat, and GitHub noise on CPU (774 MiB) with 1-click undo and coding-agent triggers
 - [Local AI Planning Tool](https://insiderllm.com/tools/vram-calculator/) - Interactive VRAM calculator with hardware, model, and task entry points
 
 ## Hardware Guides
@@ -167,6 +168,7 @@ GUIs and web interfaces for interacting with local models.
 - [Skales](https://skales.app/) - Local-first desktop AI agent; runs goals autonomously, Ollama or 15+ providers
 - [lilbee](https://github.com/tobocop2/lilbee) - Single-executable local-model manager; answers questions about your files and code with citations, terminal UI + MCP server
 - [OATS](https://github.com/ariso-ai/oats) - On-device macOS meeting notes with transcription, speaker labels, and AI summaries
+- [Ghost](https://github.com/ferdousbhai/ghost) - Query local mail, chats, calendar, notes, and files privately with Gemma 4 E2B on Linux and Mac
 
 ### Web Interfaces
 
