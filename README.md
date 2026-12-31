@@ -175,6 +175,7 @@ GUIs and web interfaces for interacting with local models.
 - [SillyTavern](https://github.com/SillyTavern/SillyTavern) - Frontend for chat/roleplay with local models
 - [LibreChat](https://github.com/danny-avila/LibreChat) - Multi-provider chat interface
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - RAG-focused interface with document upload
+- [DraftGuard](https://github.com/deswear/draftguard) - Draft WhatsApp Web replies; chats stay local with Ollama, but not with optional Gemini or OpenAI
 
 ### Guides
 
