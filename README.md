@@ -43,6 +43,7 @@ New to local AI? Start here.
 Interactive tools for planning and optimizing your local AI setup.
 
 - [Local AI Planning Tool](https://insiderllm.com/tools/vram-calculator/) - Interactive VRAM calculator with hardware, model, and task entry points
+- [Local LLM Picker](https://github.com/richexplorer/local-llm-picker-mac) - Check which small open-weight LLMs fit your Mac's memory or GPU VRAM before you download, offline
 
 ## Hardware Guides
 
