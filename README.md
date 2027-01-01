@@ -474,6 +474,7 @@ Practical applications and scenario-specific guides.
 - [Local AI for Small Business](https://insiderllm.com/guides/local-ai-small-business-replace-subscriptions/) - Replace $1,500/yr in AI subscriptions with a $600 mini PC
 - [Rescued Hardware, Rescued Bees](https://insiderllm.com/guides/rescued-hardware-rescued-bees/) - Building tech from what others throw away
 - [DailyVox](https://getdailyvox.com) - iOS voice diary with on-device sentiment, entity, and personality analysis; no cloud, no data collection
+- [Fake News Detection System](https://github.com/rdxhemadri/Fake-News-Detection-System) - Self-hosted verification pipeline with local ML models; claim evidence trail and audit log
 
 ### Philosophy & Opinion
 
