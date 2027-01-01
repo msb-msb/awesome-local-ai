@@ -372,6 +372,7 @@ Going deeper into local AI.
 - [Embedding Models for RAG](https://insiderllm.com/guides/embedding-models-rag/) - nomic-embed-text, Qwen3-Embedding, bge-m3 compared
 - [Ghost Knowledge](https://insiderllm.com/guides/ghost-knowledge-rag-stale-embeddings/) - When your RAG system cites documents that no longer exist
 - [Chroma](https://github.com/chroma-core/chroma) - Open-source embedding database
+- [OpenAvisio](https://github.com/openavisio/openavisio) - Local AI assistant that helps family caregivers search medical documents with Ollama or vLLM
 - [Qdrant](https://github.com/qdrant/qdrant) - Vector similarity search engine
 - [FAISS](https://github.com/facebookresearch/faiss) - Facebook's similarity search library
 - [ternlight](https://github.com/soycaporal/ternlight) - On-device sentence embeddings for semantic search/RAG; ternary 1.58-bit, ~5-7 MB, runs in-browser via WASM
