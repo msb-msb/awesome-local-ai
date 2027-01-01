@@ -395,6 +395,7 @@ Going deeper into local AI.
 - [Coqui TTS](https://github.com/coqui-ai/TTS) - Text-to-speech synthesis
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly ONNX text-to-speech
 - [Piper](https://github.com/rhasspy/piper) - Fast local TTS
+- [vibe-embed](https://huggingface.co/Divi19/vibe-embed) - CPU-friendly Int8 ONNX text-to-music retrieval model (Apache-2.0, 8 languages, CC music)
 
 ### Distributed Inference
 
