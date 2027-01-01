@@ -378,6 +378,7 @@ Going deeper into local AI.
 
 ### Fine-Tuning & Training
 
+- [DPO-Mac-Lab](https://github.com/InfronAI/DPO-Mac-Lab) - Compare preference training methods on an Apple Silicon Mac with offline sample data.
 - [Fine-Tuning on Consumer Hardware](https://insiderllm.com/guides/fine-tuning-local-lora-qlora/) - LoRA and QLoRA guide
 - [Fine-Tuning on Mac](https://insiderllm.com/guides/fine-tuning-mac-lora-mlx/) - LoRA and QLoRA with MLX on Apple Silicon
 - [LoRA Training on Consumer Hardware](https://insiderllm.com/guides/lora-training-consumer-hardware/) - Fine-tune locally on your GPU
