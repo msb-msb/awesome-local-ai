@@ -392,6 +392,7 @@ Going deeper into local AI.
 - [Voice Chat with Local LLMs](https://insiderllm.com/guides/voice-chat-local-llms-whisper-tts/) - Whisper + TTS setup
 - [Whisper](https://github.com/openai/whisper) - OpenAI's speech recognition
 - [whisper.cpp](https://github.com/ggerganov/whisper.cpp) - Fast Whisper inference
+- [DuolaVoice](https://github.com/DuolaLab/DuolaVoice) - Apache-2.0 single open model for offline English dictation and spoken-draft cleanup (4.70 GB PyTorch/vLLM BF16 + 2.47 GB Apple Silicon MLX edge pack, optional free Mac app)
 - [Coqui TTS](https://github.com/coqui-ai/TTS) - Text-to-speech synthesis
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly ONNX text-to-speech
 - [Piper](https://github.com/rhasspy/piper) - Fast local TTS
