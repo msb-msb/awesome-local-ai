@@ -392,6 +392,7 @@ Going deeper into local AI.
 - [Voice Chat with Local LLMs](https://insiderllm.com/guides/voice-chat-local-llms-whisper-tts/) - Whisper + TTS setup
 - [Whisper](https://github.com/openai/whisper) - OpenAI's speech recognition
 - [whisper.cpp](https://github.com/ggerganov/whisper.cpp) - Fast Whisper inference
+- [ReedScribe](https://reedscribe.com) - Free browser-local audio/video transcription & SRT subtitle studio powered by TinyASR WebAssembly (75 languages, zero uploads, offline cache)
 - [Coqui TTS](https://github.com/coqui-ai/TTS) - Text-to-speech synthesis
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly ONNX text-to-speech
 - [Piper](https://github.com/rhasspy/piper) - Fast local TTS
