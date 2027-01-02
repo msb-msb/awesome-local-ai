@@ -43,6 +43,7 @@ New to local AI? Start here.
 Interactive tools for planning and optimizing your local AI setup.
 
 - [Local AI Planning Tool](https://insiderllm.com/tools/vram-calculator/) - Interactive VRAM calculator with hardware, model, and task entry points
+- [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local) - MIT local-first MCP server sharing isolated `AGENTS.md`, `SKILL.md` skills, files, and private notes across Claude Code, Cursor, VS Code, and Codex with no cloud dependency.
 
 ## Hardware Guides
 
