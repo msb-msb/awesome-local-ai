@@ -392,6 +392,7 @@ Going deeper into local AI.
 - [Voice Chat with Local LLMs](https://insiderllm.com/guides/voice-chat-local-llms-whisper-tts/) - Whisper + TTS setup
 - [Whisper](https://github.com/openai/whisper) - OpenAI's speech recognition
 - [whisper.cpp](https://github.com/ggerganov/whisper.cpp) - Fast Whisper inference
+- [Automater Mini](https://github.com/automater-ai/wingsuit) - Dictate into any app with local speech models; no account, no word cap
 - [Coqui TTS](https://github.com/coqui-ai/TTS) - Text-to-speech synthesis
 - [KittenTTS](https://github.com/KittenML/KittenTTS) - CPU-friendly ONNX text-to-speech
 - [Piper](https://github.com/rhasspy/piper) - Fast local TTS
